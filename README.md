@@ -28,9 +28,6 @@ Single static binary; PostgreSQL and S3 are needed only for high availability.
 An independent **CI service for building Docker images** — self-contained, with its own server, runners, and web UI. No dependency on any Git hosting vendor.  
 One Go binary, two modes: control plane and runner. Uses **rootless BuildKit**, supports SQLite or PostgreSQL, HMAC-verified webhooks, and an MCP server for AI agents.
 
-### [ipFeat](https://github.com/piqab/ipFeat)
-A macOS routing app for programs, child processes, and domains. Builds IPv4 **sing-box** configurations, applies per-program rules through a managed TUN, and ships as a Swift app with a bundled Go patch.  
-Relevant stack: **Swift**, **Go**, macOS networking, PF rules, sing-box.
 
 
 ---
