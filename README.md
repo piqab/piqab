@@ -5,7 +5,7 @@
 [![Open to work](https://img.shields.io/badge/Open%20to%20work-Senior%20Backend%20Engineer-brightgreen?style=flat-square)](mailto:mexanikinet@gmail.com))
 
 **Open to work — Senior Backend Engineer**  
-Remote / Hybrid · Europe · CET
+Remote · Hybrid · On-site
 
 I build backend systems, infrastructure tooling, and developer-facing platforms — mostly in **Go**, with a focus on networking, container infrastructure, and self-hosted services. I care about single-binary deployments, clear operational boundaries, and software that stays understandable after the first year.
 
